@@ -1,15 +1,5 @@
 [
   {
-    "id": "https://latent.space/p/formal-verification",
-    "article_published_at": "2026-11-20T21:18:41Z",
-    "digest_date": "2026-11-21"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/20/levent-alpoge",
-    "article_published_at": "2026-11-20T16:30:48Z",
-    "digest_date": "2026-11-21"
-  },
-  {
     "id": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
     "article_published_at": "2026-11-22T02:03:46Z",
     "digest_date": "2026-11-22"
@@ -263,5 +253,55 @@
     "id": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
     "article_published_at": "2026-11-27T12:00:00Z",
     "digest_date": "2026-11-27"
+  },
+  {
+    "id": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
+    "article_published_at": "2026-11-24T07:44:37Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised",
+    "article_published_at": "2026-11-27T16:09:11Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+    "article_published_at": "2026-11-28T03:45:59Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+    "article_published_at": "2026-11-27T22:19:18Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite",
+    "article_published_at": "2026-11-26T07:17:00Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux",
+    "article_published_at": "2026-11-27T15:51:00Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+    "article_published_at": "2026-11-27T23:57:17Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+    "article_published_at": "2026-11-27T00:26:17Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://www.buildyourownpaint.com/en",
+    "article_published_at": "2026-11-27T16:22:36Z",
+    "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+    "article_published_at": "2026-11-28T09:19:47Z",
+    "digest_date": "2026-11-28"
   }
 ]
