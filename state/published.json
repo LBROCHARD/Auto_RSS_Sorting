@@ -1,25 +1,5 @@
 [
   {
-    "id": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-    "article_published_at": "2026-11-22T02:03:46Z",
-    "digest_date": "2026-11-22"
-  },
-  {
-    "id": "https://gamefromscratch.com/mesh2motion-adds-props-weight-painting-and-more",
-    "article_published_at": "2026-11-21T16:27:05Z",
-    "digest_date": "2026-11-22"
-  },
-  {
-    "id": "https://linebender.org/blog/next-100-guis",
-    "article_published_at": "2026-11-21T23:10:07Z",
-    "digest_date": "2026-11-22"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/21/muru",
-    "article_published_at": "2026-11-21T23:56:28Z",
-    "digest_date": "2026-11-22"
-  },
-  {
     "id": "https://huggingface.co/blog/agentic-evals",
     "article_published_at": "2026-11-23T00:00:00Z",
     "digest_date": "2026-11-23"
@@ -42,11 +22,6 @@
   {
     "id": "https://next.ink/brief-article/apple-limite-lusage-de-son-ia-et-vend-des-quotas-plus-eleves-avec-icloud",
     "article_published_at": "2026-11-23T15:22:00Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://openai.com/index/perplexity-and-intelligence",
-    "article_published_at": "2026-11-22T00:00:00Z",
     "digest_date": "2026-11-23"
   },
   {
@@ -303,5 +278,55 @@
     "id": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
     "article_published_at": "2026-11-28T09:19:47Z",
     "digest_date": "2026-11-28"
+  },
+  {
+    "id": "https://blainehansen.me/post/mainstream-verifiable-language",
+    "article_published_at": "2026-11-26T20:06:50Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://blog.pimalaya.org/pimalaya-goes-stable",
+    "article_published_at": "2026-11-27T08:01:31Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1",
+    "article_published_at": "2026-11-27T00:00:00Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://gamefromscratch.com/unity-unreal-change-the-way-you-access-assets",
+    "article_published_at": "2026-11-26T15:19:28Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1",
+    "article_published_at": "2026-11-27T12:00:00Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://huggingface.co/blog/video-trainium3",
+    "article_published_at": "2026-11-27T00:00:00Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes",
+    "article_published_at": "2026-11-27T08:44:42Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://roboticoverlords.org/tinyhat",
+    "article_published_at": "2026-11-27T09:11:13Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "article_published_at": "2026-11-28T17:45:40Z",
+    "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+    "article_published_at": "2026-11-28T06:28:23Z",
+    "digest_date": "2026-11-29"
   }
 ]
