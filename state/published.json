@@ -1,35 +1,5 @@
 [
   {
-    "id": "https://huggingface.co/blog/agentic-evals",
-    "article_published_at": "2026-11-23T00:00:00Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://linuxfr.org/news/luneos-en-2026",
-    "article_published_at": "2026-11-22T14:03:55Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://next.ink/268395/pres-dun-francais-sur-deux-habite-a-moins-de-10-km-dun-datacenter",
-    "article_published_at": "2026-11-23T06:58:00Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://next.ink/269118/hypothese-de-riemann-une-preuve-generee-par-ia-est-elle-utile-aux-mathematiciens",
-    "article_published_at": "2026-11-23T13:22:36Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://next.ink/brief-article/apple-limite-lusage-de-son-ia-et-vend-des-quotas-plus-eleves-avec-icloud",
-    "article_published_at": "2026-11-23T15:22:00Z",
-    "digest_date": "2026-11-23"
-  },
-  {
-    "id": "https://wuemeli.com/blog/reversing-hitster-game",
-    "article_published_at": "2026-11-23T15:01:37Z",
-    "digest_date": "2026-11-23"
-  },
-  {
     "id": "https://community.nlnetlabs.nl/t/release-roto-v0-14-0/3511",
     "article_published_at": "2026-11-23T21:32:07Z",
     "digest_date": "2026-11-24"
@@ -40,28 +10,13 @@
     "digest_date": "2026-11-24"
   },
   {
-    "id": "https://gamefromscratch.com/o3de-26-10-released",
-    "article_published_at": "2026-11-23T15:37:10Z",
-    "digest_date": "2026-11-24"
-  },
-  {
     "id": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
     "article_published_at": "2026-11-24T04:14:16Z",
     "digest_date": "2026-11-24"
   },
   {
-    "id": "https://next.ink/268967/olala-on-a-disseque-le-modele-dovh-avec-trois-tetes-folles",
-    "article_published_at": "2026-11-23T16:07:00Z",
-    "digest_date": "2026-11-24"
-  },
-  {
     "id": "https://openai.com/index/introducing-shirudo",
     "article_published_at": "2026-11-23T21:20:00Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/23/datasette-charts",
-    "article_published_at": "2026-11-23T00:37:20Z",
     "digest_date": "2026-11-24"
   },
   {
@@ -72,11 +27,6 @@
   {
     "id": "https://simonwillison.net/2026/Nov/24/datasette-charts",
     "article_published_at": "2026-11-24T04:24:29Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-    "article_published_at": "2026-11-23T12:00:00Z",
     "digest_date": "2026-11-24"
   },
   {
@@ -122,11 +72,6 @@
   {
     "id": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
     "article_published_at": "2026-11-24T23:02:07Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-464",
-    "article_published_at": "2026-11-23T04:00:00Z",
     "digest_date": "2026-11-25"
   },
   {
@@ -328,5 +273,55 @@
     "id": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
     "article_published_at": "2026-11-28T06:28:23Z",
     "digest_date": "2026-11-29"
+  },
+  {
+    "id": "https://contextgeneric.dev/blog/incoherent-rust-today",
+    "article_published_at": "2026-11-30T12:45:02Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos",
+    "article_published_at": "2026-11-29T22:36:51Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/olmicro",
+    "article_published_at": "2026-11-30T16:17:39Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "article_published_at": "2026-11-30T15:10:01Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://latent.space/p/canva",
+    "article_published_at": "2026-11-30T15:00:00Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam",
+    "article_published_at": "2026-11-29T14:59:19Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide",
+    "article_published_at": "2026-11-30T16:18:00Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+    "article_published_at": "2026-11-29T23:58:09Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+    "article_published_at": "2026-11-30T14:15:28Z",
+    "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://www.mattkeeter.com/blog/2026-11-23-snowflake",
+    "article_published_at": "2026-11-30T12:18:39Z",
+    "digest_date": "2026-11-30"
   }
 ]
