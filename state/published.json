@@ -1,47 +1,7 @@
 [
   {
-    "id": "https://community.nlnetlabs.nl/t/release-roto-v0-14-0/3511",
-    "article_published_at": "2026-11-23T21:32:07Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-    "article_published_at": "2026-11-23T16:59:40Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
-    "article_published_at": "2026-11-24T04:14:16Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://openai.com/index/introducing-shirudo",
-    "article_published_at": "2026-11-23T21:20:00Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/23/glm-54",
-    "article_published_at": "2026-11-23T23:40:49Z",
-    "digest_date": "2026-11-24"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/24/datasette-charts",
-    "article_published_at": "2026-11-24T04:24:29Z",
-    "digest_date": "2026-11-24"
-  },
-  {
     "id": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
     "article_published_at": "2026-11-25T13:09:22Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://gpuopen.com/learn/amd-rt-mlas-vulkan",
-    "article_published_at": "2026-11-24T18:00:00Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-    "article_published_at": "2026-11-24T16:34:13Z",
     "digest_date": "2026-11-25"
   },
   {
@@ -60,28 +20,8 @@
     "digest_date": "2026-11-25"
   },
   {
-    "id": "https://openai.com/business/customer-stories/ifood",
-    "article_published_at": "2026-11-24T00:00:00Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/24/datasette-agent",
-    "article_published_at": "2026-11-24T03:45:57Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-    "article_published_at": "2026-11-24T23:02:07Z",
-    "digest_date": "2026-11-25"
-  },
-  {
     "id": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
     "article_published_at": "2026-11-25T15:00:00Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://godotengine.org/article/dev-snapshot-godot-4-8-beta-5",
-    "article_published_at": "2026-11-24T12:00:00Z",
     "digest_date": "2026-11-26"
   },
   {
@@ -102,11 +42,6 @@
   {
     "id": "https://next.ink/260035/alerte-sur-les-sites-genai-disponible-sur-safari-et-recense-20-000-sites-aux-contenus-ia",
     "article_published_at": "2026-11-26T08:58:37Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://next.ink/269432/glm-5-4-avec-loop-transformer-z-ai-propose-un-modele-pour-le-code-plus-generaliste",
-    "article_published_at": "2026-11-24T07:45:00Z",
     "digest_date": "2026-11-26"
   },
   {
@@ -145,18 +80,8 @@
     "digest_date": "2026-11-27"
   },
   {
-    "id": "https://next.ink/269175/avec-olala-ovh-vise-un-mythos-europeen-et-un-modele-a-3-000-milliards-de-parametres",
-    "article_published_at": "2026-11-24T08:09:00Z",
-    "digest_date": "2026-11-27"
-  },
-  {
     "id": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres",
     "article_published_at": "2026-11-27T14:07:51Z",
-    "digest_date": "2026-11-27"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/23/ladybird",
-    "article_published_at": "2026-11-23T21:46:35Z",
     "digest_date": "2026-11-27"
   },
   {
@@ -173,11 +98,6 @@
     "id": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
     "article_published_at": "2026-11-27T12:00:00Z",
     "digest_date": "2026-11-27"
-  },
-  {
-    "id": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-115-global",
-    "article_published_at": "2026-11-24T07:44:37Z",
-    "digest_date": "2026-11-28"
   },
   {
     "id": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised",
@@ -323,5 +243,55 @@
     "id": "https://www.mattkeeter.com/blog/2026-11-23-snowflake",
     "article_published_at": "2026-11-30T12:18:39Z",
     "digest_date": "2026-11-30"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+    "article_published_at": "2026-11-25T15:00:00Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+    "article_published_at": "2026-11-30T17:30:00Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://godotengine.org/article/godot-apple-vision-pro",
+    "article_published_at": "2026-12-01T12:00:00Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "article_published_at": "2026-12-01T15:56:55Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+    "article_published_at": "2026-12-01T20:18:12Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi",
+    "article_published_at": "2026-12-01T16:10:15Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build",
+    "article_published_at": "2026-12-01T07:52:46Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+    "article_published_at": "2026-12-01T20:48:54Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/1/ty",
+    "article_published_at": "2026-12-01T21:53:09Z",
+    "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-465",
+    "article_published_at": "2026-11-30T04:00:00Z",
+    "digest_date": "2026-12-01"
   }
 ]
