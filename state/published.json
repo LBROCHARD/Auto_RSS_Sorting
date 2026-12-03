@@ -1,57 +1,12 @@
 [
   {
-    "id": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-    "article_published_at": "2026-11-25T13:09:22Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-    "article_published_at": "2026-11-25T04:29:07Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://lucumr.pocoo.org/2026/11/25/poisoning",
-    "article_published_at": "2026-11-25T05:10:37Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://next.ink/269700/avec-shirudo-openai-et-cisco-veulent-proteger-linux-en-attendant-les-correctifs",
-    "article_published_at": "2026-11-25T08:19:00Z",
-    "digest_date": "2026-11-25"
-  },
-  {
-    "id": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-    "article_published_at": "2026-11-25T15:00:00Z",
-    "digest_date": "2026-11-26"
-  },
-  {
     "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "article_published_at": "2026-11-26T11:37:17Z",
     "digest_date": "2026-11-26"
   },
   {
-    "id": "https://huggingface.co/blog/training-swarms",
-    "article_published_at": "2026-11-26T00:00:00Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them",
-    "article_published_at": "2026-11-25T22:23:41Z",
-    "digest_date": "2026-11-26"
-  },
-  {
     "id": "https://next.ink/260035/alerte-sur-les-sites-genai-disponible-sur-safari-et-recense-20-000-sites-aux-contenus-ia",
     "article_published_at": "2026-11-26T08:58:37Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://next.ink/269751/signal-veut-empecher-les-agents-ia-de-lire-les-messages",
-    "article_published_at": "2026-11-25T06:37:27Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://next.ink/269774/eau-chaude-gpu-froids-ovh-ne-veut-plus-consommer-deau-dans-ses-datacenters",
-    "article_published_at": "2026-11-25T15:48:53Z",
     "digest_date": "2026-11-26"
   },
   {
@@ -70,11 +25,6 @@
     "digest_date": "2026-11-27"
   },
   {
-    "id": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-    "article_published_at": "2026-11-25T22:28:01Z",
-    "digest_date": "2026-11-27"
-  },
-  {
     "id": "https://next.ink/268574/olala-on-a-teste-des-ia-generatives-sur-cpu-avec-5-machines-et-plus-de-1-000-prompts",
     "article_published_at": "2026-11-27T10:34:49Z",
     "digest_date": "2026-11-27"
@@ -87,11 +37,6 @@
   {
     "id": "https://sunshowers.io/posts/on-poisoning",
     "article_published_at": "2026-11-26T11:51:23Z",
-    "digest_date": "2026-11-27"
-  },
-  {
-    "id": "https://this-week-in-rust.org/blog/2026/11/25/this-week-in-rust-679",
-    "article_published_at": "2026-11-25T05:00:00Z",
     "digest_date": "2026-11-27"
   },
   {
@@ -245,11 +190,6 @@
     "digest_date": "2026-11-30"
   },
   {
-    "id": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-    "article_published_at": "2026-11-25T15:00:00Z",
-    "digest_date": "2026-12-01"
-  },
-  {
     "id": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
     "article_published_at": "2026-11-30T17:30:00Z",
     "digest_date": "2026-12-01"
@@ -293,5 +233,55 @@
     "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-465",
     "article_published_at": "2026-11-30T04:00:00Z",
     "digest_date": "2026-12-01"
+  },
+  {
+    "id": "https://8e9f.github.io/amber_eye",
+    "article_published_at": "2026-12-02T18:31:50Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+    "article_published_at": "2026-12-02T18:30:34Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026",
+    "article_published_at": "2026-12-02T20:00:00Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmoweb2",
+    "article_published_at": "2026-12-02T15:59:23Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://laravel.com/blog/introducing-laravel-for-rust",
+    "article_published_at": "2026-12-01T23:33:38Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+    "article_published_at": "2026-12-03T02:15:24Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain",
+    "article_published_at": "2026-12-02T16:21:00Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram",
+    "article_published_at": "2026-12-02T13:03:17Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique",
+    "article_published_at": "2026-12-02T10:36:31Z",
+    "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/momentic",
+    "article_published_at": "2026-12-02T00:00:00Z",
+    "digest_date": "2026-12-03"
   }
 ]
