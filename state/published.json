@@ -1,30 +1,5 @@
 [
   {
-    "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "article_published_at": "2026-11-26T11:37:17Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://next.ink/260035/alerte-sur-les-sites-genai-disponible-sur-safari-et-recense-20-000-sites-aux-contenus-ia",
-    "article_published_at": "2026-11-26T08:58:37Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://next.ink/270124/claude-sait-maintenant-produire-des-applications-a-partir-dartefacts",
-    "article_published_at": "2026-11-26T08:20:00Z",
-    "digest_date": "2026-11-26"
-  },
-  {
-    "id": "https://janlukas.blog/posts/ai-self-hosting",
-    "article_published_at": "2026-11-27T01:50:42Z",
-    "digest_date": "2026-11-27"
-  },
-  {
-    "id": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-    "article_published_at": "2026-11-26T23:02:48Z",
-    "digest_date": "2026-11-27"
-  },
-  {
     "id": "https://next.ink/268574/olala-on-a-teste-des-ia-generatives-sur-cpu-avec-5-machines-et-plus-de-1-000-prompts",
     "article_published_at": "2026-11-27T10:34:49Z",
     "digest_date": "2026-11-27"
@@ -32,11 +7,6 @@
   {
     "id": "https://next.ink/270519/ariane-succede-officiellement-a-la-dinum-et-pourra-imposer-ses-outils-aux-ministeres",
     "article_published_at": "2026-11-27T14:07:51Z",
-    "digest_date": "2026-11-27"
-  },
-  {
-    "id": "https://sunshowers.io/posts/on-poisoning",
-    "article_published_at": "2026-11-26T11:51:23Z",
     "digest_date": "2026-11-27"
   },
   {
@@ -60,11 +30,6 @@
     "digest_date": "2026-11-28"
   },
   {
-    "id": "https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite",
-    "article_published_at": "2026-11-26T07:17:00Z",
-    "digest_date": "2026-11-28"
-  },
-  {
     "id": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux",
     "article_published_at": "2026-11-27T15:51:00Z",
     "digest_date": "2026-11-28"
@@ -72,11 +37,6 @@
   {
     "id": "https://simonwillison.net/2026/Nov/27/datasette-charts",
     "article_published_at": "2026-11-27T23:57:17Z",
-    "digest_date": "2026-11-28"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-    "article_published_at": "2026-11-27T00:26:17Z",
     "digest_date": "2026-11-28"
   },
   {
@@ -90,33 +50,13 @@
     "digest_date": "2026-11-28"
   },
   {
-    "id": "https://blainehansen.me/post/mainstream-verifiable-language",
-    "article_published_at": "2026-11-26T20:06:50Z",
-    "digest_date": "2026-11-29"
-  },
-  {
     "id": "https://blog.pimalaya.org/pimalaya-goes-stable",
     "article_published_at": "2026-11-27T08:01:31Z",
     "digest_date": "2026-11-29"
   },
   {
-    "id": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1",
-    "article_published_at": "2026-11-27T00:00:00Z",
-    "digest_date": "2026-11-29"
-  },
-  {
-    "id": "https://gamefromscratch.com/unity-unreal-change-the-way-you-access-assets",
-    "article_published_at": "2026-11-26T15:19:28Z",
-    "digest_date": "2026-11-29"
-  },
-  {
     "id": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1",
     "article_published_at": "2026-11-27T12:00:00Z",
-    "digest_date": "2026-11-29"
-  },
-  {
-    "id": "https://huggingface.co/blog/video-trainium3",
-    "article_published_at": "2026-11-27T00:00:00Z",
     "digest_date": "2026-11-29"
   },
   {
@@ -283,5 +223,55 @@
     "id": "https://openai.com/business/customer-stories/momentic",
     "article_published_at": "2026-12-02T00:00:00Z",
     "digest_date": "2026-12-03"
+  },
+  {
+    "id": "https://behdad.org/doc/from-paper-to-screen.pdf",
+    "article_published_at": "2026-12-04T03:32:54Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games",
+    "article_published_at": "2026-12-04T10:00:00Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://greensoftware.foundation/articles/green-software-patterns-catalog-from-vision-to-patterns-20",
+    "article_published_at": "2026-12-03T00:00:00Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "article_published_at": "2026-11-28T00:00:00Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4",
+    "article_published_at": "2026-12-04T00:00:00Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+    "article_published_at": "2026-12-04T04:16:07Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://linuxfr.org/news/virtum-des-labs-de-machines-virtuelles-kvm-decrits-dans-un-fichier-yaml",
+    "article_published_at": "2026-12-03T10:56:24Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680",
+    "article_published_at": "2026-12-02T05:00:00Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra",
+    "article_published_at": "2026-12-03T19:21:28Z",
+    "digest_date": "2026-12-04"
+  },
+  {
+    "id": "https://www.notebookcheck.net/Reverse-engineered-open-source-Nvidia-driver-for-Linux-improves-performance-by-up-to-23-over-official-driver.1463274.0.html",
+    "article_published_at": "2026-12-02T22:42:32Z",
+    "digest_date": "2026-12-04"
   }
 ]
