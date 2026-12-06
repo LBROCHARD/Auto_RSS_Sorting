@@ -1,10 +1,5 @@
 [
   {
-    "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-    "article_published_at": "2026-11-28T17:45:40Z",
-    "digest_date": "2026-11-29"
-  },
-  {
     "id": "https://contextgeneric.dev/blog/incoherent-rust-today",
     "article_published_at": "2026-11-30T12:45:02Z",
     "digest_date": "2026-11-30"
@@ -243,5 +238,55 @@
     "id": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
     "article_published_at": "2026-12-05T06:14:18Z",
     "digest_date": "2026-12-05"
+  },
+  {
+    "id": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+    "article_published_at": "2026-12-06T05:37:01Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia",
+    "article_published_at": "2026-12-04T16:58:00Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "article_published_at": "2026-12-05T09:00:00Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://puszke.itch.io/asepritemodelmaker",
+    "article_published_at": "2026-12-06T06:13:39Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+    "article_published_at": "2026-12-06T06:52:30Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+    "article_published_at": "2026-12-03T05:06:41Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+    "article_published_at": "2026-12-05T23:57:34Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+    "article_published_at": "2026-12-05T23:12:52Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+    "article_published_at": "2026-12-05T18:13:53Z",
+    "digest_date": "2026-12-06"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+    "article_published_at": "2026-12-06T12:24:28Z",
+    "digest_date": "2026-12-06"
   }
 ]
