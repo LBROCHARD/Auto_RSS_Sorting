@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-    "article_published_at": "2026-11-30T17:30:00Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://godotengine.org/article/godot-apple-vision-pro",
-    "article_published_at": "2026-12-01T12:00:00Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "article_published_at": "2026-12-01T15:56:55Z",
-    "digest_date": "2026-12-01"
-  },
-  {
     "id": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
     "article_published_at": "2026-12-01T20:18:12Z",
     "digest_date": "2026-12-01"
@@ -22,11 +7,6 @@
   {
     "id": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi",
     "article_published_at": "2026-12-01T16:10:15Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build",
-    "article_published_at": "2026-12-01T07:52:46Z",
     "digest_date": "2026-12-01"
   },
   {
@@ -283,5 +263,55 @@
     "id": "https://www.youtube.com/watch?v=SJ1UA8Czcsk",
     "article_published_at": "2026-12-07T14:24:03Z",
     "digest_date": "2026-12-07"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+    "article_published_at": "2026-12-07T16:54:29Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://edvong.com/stop-generic-type-explosion",
+    "article_published_at": "2026-12-07T20:28:11Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://latent.space/p/apify",
+    "article_published_at": "2026-12-08T16:00:00Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://latent.space/p/time-travel",
+    "article_published_at": "2026-12-08T15:00:00Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+    "article_published_at": "2026-12-08T00:11:48Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug",
+    "article_published_at": "2026-12-08T14:44:33Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces",
+    "article_published_at": "2026-12-08T10:38:00Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+    "article_published_at": "2026-12-07T21:46:56Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "article_published_at": "2026-12-08T00:14:13Z",
+    "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://www.cnil.fr/fr/paname",
+    "article_published_at": "2026-12-08T12:00:00Z",
+    "digest_date": "2026-12-08"
   }
 ]
