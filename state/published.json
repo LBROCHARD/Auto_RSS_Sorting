@@ -1,72 +1,12 @@
 [
   {
-    "id": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-    "article_published_at": "2026-12-01T20:18:12Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi",
-    "article_published_at": "2026-12-01T16:10:15Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-    "article_published_at": "2026-12-01T20:48:54Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/1/ty",
-    "article_published_at": "2026-12-01T21:53:09Z",
-    "digest_date": "2026-12-01"
-  },
-  {
-    "id": "https://8e9f.github.io/amber_eye",
-    "article_published_at": "2026-12-02T18:31:50Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-    "article_published_at": "2026-12-02T18:30:34Z",
-    "digest_date": "2026-12-03"
-  },
-  {
     "id": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026",
     "article_published_at": "2026-12-02T20:00:00Z",
     "digest_date": "2026-12-03"
   },
   {
-    "id": "https://huggingface.co/blog/allenai/molmoweb2",
-    "article_published_at": "2026-12-02T15:59:23Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://laravel.com/blog/introducing-laravel-for-rust",
-    "article_published_at": "2026-12-01T23:33:38Z",
-    "digest_date": "2026-12-03"
-  },
-  {
     "id": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
     "article_published_at": "2026-12-03T02:15:24Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain",
-    "article_published_at": "2026-12-02T16:21:00Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram",
-    "article_published_at": "2026-12-02T13:03:17Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique",
-    "article_published_at": "2026-12-02T10:36:31Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/momentic",
-    "article_published_at": "2026-12-02T00:00:00Z",
     "digest_date": "2026-12-03"
   },
   {
@@ -97,11 +37,6 @@
   {
     "id": "https://linuxfr.org/news/virtum-des-labs-de-machines-virtuelles-kvm-decrits-dans-un-fichier-yaml",
     "article_published_at": "2026-12-03T10:56:24Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://this-week-in-rust.org/blog/2026/12/02/this-week-in-rust-680",
-    "article_published_at": "2026-12-02T05:00:00Z",
     "digest_date": "2026-12-04"
   },
   {
@@ -313,5 +248,55 @@
     "id": "https://www.cnil.fr/fr/paname",
     "article_published_at": "2026-12-08T12:00:00Z",
     "digest_date": "2026-12-08"
+  },
+  {
+    "id": "https://blog.goose.love/posts/agents-md-benchmarks",
+    "article_published_at": "2026-12-07T11:15:07Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://gamefromscratch.com/tinynedo-real-time-cloth-physics-in-22kb",
+    "article_published_at": "2026-12-08T18:07:20Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3",
+    "article_published_at": "2026-12-08T12:00:00Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "article_published_at": "2026-12-09T17:04:49Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://huggingface.co/blog/recall-eval",
+    "article_published_at": "2026-12-09T00:00:00Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant",
+    "article_published_at": "2026-12-09T15:05:40Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+    "article_published_at": "2026-12-07T07:03:41Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/7/llm",
+    "article_published_at": "2026-12-07T23:57:32Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/8/earshot",
+    "article_published_at": "2026-12-08T22:38:00Z",
+    "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466",
+    "article_published_at": "2026-12-06T04:00:00Z",
+    "digest_date": "2026-12-09"
   }
 ]
