@@ -1,15 +1,5 @@
 [
   {
-    "id": "https://gpuopen.com/learn/amd-directx12-agility-sdk-december-2026",
-    "article_published_at": "2026-12-02T20:00:00Z",
-    "digest_date": "2026-12-03"
-  },
-  {
-    "id": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-    "article_published_at": "2026-12-03T02:15:24Z",
-    "digest_date": "2026-12-03"
-  },
-  {
     "id": "https://behdad.org/doc/from-paper-to-screen.pdf",
     "article_published_at": "2026-12-04T03:32:54Z",
     "digest_date": "2026-12-04"
@@ -20,11 +10,6 @@
     "digest_date": "2026-12-04"
   },
   {
-    "id": "https://greensoftware.foundation/articles/green-software-patterns-catalog-from-vision-to-patterns-20",
-    "article_published_at": "2026-12-03T00:00:00Z",
-    "digest_date": "2026-12-04"
-  },
-  {
     "id": "https://huggingface.co/blog/qwen4",
     "article_published_at": "2026-12-04T00:00:00Z",
     "digest_date": "2026-12-04"
@@ -32,21 +17,6 @@
   {
     "id": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
     "article_published_at": "2026-12-04T04:16:07Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://linuxfr.org/news/virtum-des-labs-de-machines-virtuelles-kvm-decrits-dans-un-fichier-yaml",
-    "article_published_at": "2026-12-03T10:56:24Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra",
-    "article_published_at": "2026-12-03T19:21:28Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://www.notebookcheck.net/Reverse-engineered-open-source-Nvidia-driver-for-Linux-improves-performance-by-up-to-23-over-official-driver.1463274.0.html",
-    "article_published_at": "2026-12-02T22:42:32Z",
     "digest_date": "2026-12-04"
   },
   {
@@ -62,11 +32,6 @@
   {
     "id": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
     "article_published_at": "2026-12-04T18:24:42Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope",
-    "article_published_at": "2026-12-03T14:34:21Z",
     "digest_date": "2026-12-05"
   },
   {
@@ -122,11 +87,6 @@
   {
     "id": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
     "article_published_at": "2026-12-06T06:52:30Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/3/matthew-prince",
-    "article_published_at": "2026-12-03T05:06:41Z",
     "digest_date": "2026-12-06"
   },
   {
@@ -298,5 +258,55 @@
     "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466",
     "article_published_at": "2026-12-06T04:00:00Z",
     "digest_date": "2026-12-09"
+  },
+  {
+    "id": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes",
+    "article_published_at": "2026-12-10T17:55:20Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "article_published_at": "2026-12-10T15:05:52Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles",
+    "article_published_at": "2026-12-10T11:41:49Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://next.ink/273100/la-france-veut-partager-ses-moyens-de-faire-face-aux-risques-d-iapocalypse",
+    "article_published_at": "2026-12-10T09:49:29Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie",
+    "article_published_at": "2026-12-10T14:39:28Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai",
+    "article_published_at": "2026-12-10T17:09:20Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs",
+    "article_published_at": "2026-12-10T15:48:00Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "article_published_at": "2026-12-09T09:00:00Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+    "article_published_at": "2026-12-09T22:49:53Z",
+    "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+    "article_published_at": "2026-12-09T23:56:27Z",
+    "digest_date": "2026-12-10"
   }
 ]
