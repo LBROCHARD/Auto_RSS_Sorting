@@ -1,62 +1,7 @@
 [
   {
-    "id": "https://behdad.org/doc/from-paper-to-screen.pdf",
-    "article_published_at": "2026-12-04T03:32:54Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games",
-    "article_published_at": "2026-12-04T10:00:00Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://huggingface.co/blog/qwen4",
-    "article_published_at": "2026-12-04T00:00:00Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-    "article_published_at": "2026-12-04T04:16:07Z",
-    "digest_date": "2026-12-04"
-  },
-  {
-    "id": "https://gpuopen.com/learn/genss-generative-supersampling-research",
-    "article_published_at": "2026-12-04T16:00:00Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-    "article_published_at": "2026-12-04T19:48:56Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-    "article_published_at": "2026-12-04T18:24:42Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://next.ink/272141/datacenters-dans-lespace-le-plan-de-nvidia-et-spacex-google-tempere-leurope-avance",
-    "article_published_at": "2026-12-04T14:04:19Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts",
-    "article_published_at": "2026-12-04T10:01:54Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "article_published_at": "2026-12-04T00:00:00Z",
-    "digest_date": "2026-12-05"
-  },
-  {
     "id": "https://simonwillison.net/2026/Dec/4/datasette-lite",
     "article_published_at": "2026-12-04T23:34:10Z",
-    "digest_date": "2026-12-05"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/4/november",
-    "article_published_at": "2026-12-04T18:48:52Z",
     "digest_date": "2026-12-05"
   },
   {
@@ -67,11 +12,6 @@
   {
     "id": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
     "article_published_at": "2026-12-06T05:37:01Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia",
-    "article_published_at": "2026-12-04T16:58:00Z",
     "digest_date": "2026-12-06"
   },
   {
@@ -308,5 +248,55 @@
     "id": "https://simonwillison.net/2026/Dec/9/running-local-llms",
     "article_published_at": "2026-12-09T23:56:27Z",
     "digest_date": "2026-12-10"
+  },
+  {
+    "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "article_published_at": "2026-12-11T14:59:34Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://gamefromscratch.com/godot-4-8-released",
+    "article_published_at": "2026-12-10T21:12:34Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://gamefromscratch.com/sbox-goes-free-new-c-renderer",
+    "article_published_at": "2026-12-11T15:11:12Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together",
+    "article_published_at": "2026-12-10T16:00:00Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://greensoftware.foundation/articles/when-standards-take-root-reflections-from-taiwan-on-green-software",
+    "article_published_at": "2026-12-10T00:00:00Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://latent.space/p/lovable",
+    "article_published_at": "2026-12-10T21:51:50Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "article_published_at": "2026-12-10T08:00:00Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+    "article_published_at": "2026-12-10T07:35:15Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+    "article_published_at": "2026-12-09T22:58:54Z",
+    "digest_date": "2026-12-11"
+  },
+  {
+    "id": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+    "article_published_at": "2026-12-11T12:00:00Z",
+    "digest_date": "2026-12-11"
   }
 ]
