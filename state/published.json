@@ -1,35 +1,5 @@
 [
   {
-    "id": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-    "article_published_at": "2026-12-06T05:37:01Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://puszke.itch.io/asepritemodelmaker",
-    "article_published_at": "2026-12-06T06:13:39Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-    "article_published_at": "2026-12-06T06:52:30Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-    "article_published_at": "2026-12-05T23:57:34Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-    "article_published_at": "2026-12-05T23:12:52Z",
-    "digest_date": "2026-12-06"
-  },
-  {
-    "id": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
-    "article_published_at": "2026-12-06T12:24:28Z",
-    "digest_date": "2026-12-06"
-  },
-  {
     "id": "https://gamefromscratch.com/unity-spark-hands-on",
     "article_published_at": "2026-12-07T16:02:39Z",
     "digest_date": "2026-12-07"
@@ -37,11 +7,6 @@
   {
     "id": "https://latent.space/p/aisys",
     "article_published_at": "2026-12-06T21:52:58Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-    "article_published_at": "2026-12-06T05:37:01Z",
     "digest_date": "2026-12-07"
   },
   {
@@ -167,11 +132,6 @@
   {
     "id": "https://simonwillison.net/2026/Dec/8/earshot",
     "article_published_at": "2026-12-08T22:38:00Z",
-    "digest_date": "2026-12-09"
-  },
-  {
-    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466",
-    "article_published_at": "2026-12-06T04:00:00Z",
     "digest_date": "2026-12-09"
   },
   {
@@ -323,5 +283,55 @@
     "id": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
     "article_published_at": "2026-12-11T23:03:38Z",
     "digest_date": "2026-12-12"
+  },
+  {
+    "id": "https://jyn.dev/rust-needs-to-decentralize",
+    "article_published_at": "2026-12-13T18:41:15Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://linuxfr.org/news/term-gtk4",
+    "article_published_at": "2026-12-10T09:10:35Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "article_published_at": "2026-12-12T12:21:28Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire",
+    "article_published_at": "2026-12-11T11:21:00Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable",
+    "article_published_at": "2026-12-08T16:32:00Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+    "article_published_at": "2026-12-10T19:08:39Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://servo.org/blog/2026/12/11/servo-0.9.0-release",
+    "article_published_at": "2026-12-11T11:58:35Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+    "article_published_at": "2026-12-12T23:54:53Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://www.painterengine.com",
+    "article_published_at": "2026-12-13T13:46:15Z",
+    "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+    "article_published_at": "2026-12-13T08:37:00Z",
+    "digest_date": "2026-12-13"
   }
 ]
