@@ -1,55 +1,5 @@
 [
   {
-    "id": "https://gamefromscratch.com/unity-spark-hands-on",
-    "article_published_at": "2026-12-07T16:02:39Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://latent.space/p/aisys",
-    "article_published_at": "2026-12-06T21:52:58Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://next.ink/261114/20-centimes-lactu-depuis-deux-mois-next-laisse-une-ia-publier-seule",
-    "article_published_at": "2026-12-07T15:24:55Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia",
-    "article_published_at": "2026-12-07T13:11:23Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia",
-    "article_published_at": "2026-12-07T07:42:33Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://next.ink/brief-article/whatsapp-active-les-discussions-de-groupe-avec-les-messageries-tierces-dans-lue",
-    "article_published_at": "2026-12-07T06:46:17Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-    "article_published_at": "2026-12-07T05:33:18Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://www.youtube.com/watch?v=SJ1UA8Czcsk",
-    "article_published_at": "2026-12-07T14:24:03Z",
-    "digest_date": "2026-12-07"
-  },
-  {
-    "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-    "article_published_at": "2026-12-07T16:54:29Z",
-    "digest_date": "2026-12-08"
-  },
-  {
-    "id": "https://edvong.com/stop-generic-type-explosion",
-    "article_published_at": "2026-12-07T20:28:11Z",
-    "digest_date": "2026-12-08"
-  },
-  {
     "id": "https://latent.space/p/apify",
     "article_published_at": "2026-12-08T16:00:00Z",
     "digest_date": "2026-12-08"
@@ -75,11 +25,6 @@
     "digest_date": "2026-12-08"
   },
   {
-    "id": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-    "article_published_at": "2026-12-07T21:46:56Z",
-    "digest_date": "2026-12-08"
-  },
-  {
     "id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
     "article_published_at": "2026-12-08T00:14:13Z",
     "digest_date": "2026-12-08"
@@ -88,11 +33,6 @@
     "id": "https://www.cnil.fr/fr/paname",
     "article_published_at": "2026-12-08T12:00:00Z",
     "digest_date": "2026-12-08"
-  },
-  {
-    "id": "https://blog.goose.love/posts/agents-md-benchmarks",
-    "article_published_at": "2026-12-07T11:15:07Z",
-    "digest_date": "2026-12-09"
   },
   {
     "id": "https://gamefromscratch.com/tinynedo-real-time-cloth-physics-in-22kb",
@@ -117,11 +57,6 @@
   {
     "id": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant",
     "article_published_at": "2026-12-09T15:05:40Z",
-    "digest_date": "2026-12-09"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-    "article_published_at": "2026-12-07T07:03:41Z",
     "digest_date": "2026-12-09"
   },
   {
@@ -333,5 +268,55 @@
     "id": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
     "article_published_at": "2026-12-13T08:37:00Z",
     "digest_date": "2026-12-13"
+  },
+  {
+    "id": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+    "article_published_at": "2026-12-11T08:00:00Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+    "article_published_at": "2026-12-08T08:00:00Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://gamefromscratch.com/phaser-4-3-arrakis-released",
+    "article_published_at": "2026-12-14T17:01:55Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://gamefromscratch.com/unity-7-beta-preview-is-here",
+    "article_published_at": "2026-12-14T19:04:13Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "article_published_at": "2026-12-14T21:49:44Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques",
+    "article_published_at": "2026-12-14T08:11:00Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro",
+    "article_published_at": "2026-12-14T11:08:06Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware",
+    "article_published_at": "2026-12-14T12:37:00Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://openai.com/index/meet-skydive",
+    "article_published_at": "2026-12-14T18:00:00Z",
+    "digest_date": "2026-12-14"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+    "article_published_at": "2026-12-13T23:45:15Z",
+    "digest_date": "2026-12-14"
   }
 ]
