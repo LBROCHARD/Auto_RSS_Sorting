@@ -1,15 +1,5 @@
 [
   {
-    "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "article_published_at": "2026-12-09T17:04:49Z",
-    "digest_date": "2026-12-09"
-  },
-  {
-    "id": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant",
-    "article_published_at": "2026-12-09T15:05:40Z",
-    "digest_date": "2026-12-09"
-  },
-  {
     "id": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes",
     "article_published_at": "2026-12-10T17:55:20Z",
     "digest_date": "2026-12-10"
@@ -25,11 +15,6 @@
     "digest_date": "2026-12-10"
   },
   {
-    "id": "https://next.ink/273100/la-france-veut-partager-ses-moyens-de-faire-face-aux-risques-d-iapocalypse",
-    "article_published_at": "2026-12-10T09:49:29Z",
-    "digest_date": "2026-12-10"
-  },
-  {
     "id": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie",
     "article_published_at": "2026-12-10T14:39:28Z",
     "digest_date": "2026-12-10"
@@ -42,21 +27,6 @@
   {
     "id": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs",
     "article_published_at": "2026-12-10T15:48:00Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "article_published_at": "2026-12-09T09:00:00Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
-    "article_published_at": "2026-12-09T22:49:53Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-    "article_published_at": "2026-12-09T23:56:27Z",
     "digest_date": "2026-12-10"
   },
   {
@@ -80,28 +50,8 @@
     "digest_date": "2026-12-11"
   },
   {
-    "id": "https://greensoftware.foundation/articles/when-standards-take-root-reflections-from-taiwan-on-green-software",
-    "article_published_at": "2026-12-10T00:00:00Z",
-    "digest_date": "2026-12-11"
-  },
-  {
     "id": "https://latent.space/p/lovable",
     "article_published_at": "2026-12-10T21:51:50Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "article_published_at": "2026-12-10T08:00:00Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/10/claude-model-4",
-    "article_published_at": "2026-12-10T07:35:15Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
-    "article_published_at": "2026-12-09T22:58:54Z",
     "digest_date": "2026-12-11"
   },
   {
@@ -112,16 +62,6 @@
   {
     "id": "https://arxiv.org/abs/2509.24372",
     "article_published_at": "2026-12-12T00:40:38Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://gpuopen.com/learn/amd-worldmotion-tetcageapi",
-    "article_published_at": "2026-12-09T17:00:00Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "article_published_at": "2026-12-10T00:00:00Z",
     "digest_date": "2026-12-12"
   },
   {
@@ -145,16 +85,6 @@
     "digest_date": "2026-12-12"
   },
   {
-    "id": "https://this-week-in-rust.org/blog/2026/12/09/this-week-in-rust-681",
-    "article_published_at": "2026-12-09T05:00:00Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "article_published_at": "2026-12-09T03:39:36Z",
-    "digest_date": "2026-12-12"
-  },
-  {
     "id": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
     "article_published_at": "2026-12-11T23:03:38Z",
     "digest_date": "2026-12-12"
@@ -162,11 +92,6 @@
   {
     "id": "https://jyn.dev/rust-needs-to-decentralize",
     "article_published_at": "2026-12-13T18:41:15Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://linuxfr.org/news/term-gtk4",
-    "article_published_at": "2026-12-10T09:10:35Z",
     "digest_date": "2026-12-13"
   },
   {
@@ -298,5 +223,55 @@
     "id": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
     "article_published_at": "2026-12-14T23:01:10Z",
     "digest_date": "2026-12-16"
+  },
+  {
+    "id": "https://latent.space/p/dyno",
+    "article_published_at": "2026-12-17T02:22:56Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://linuxfr.org/news/plustek-opticbook-4800-un-pilote-libre-pour-linux-et-une-application-de-numerisation-de-livres",
+    "article_published_at": "2026-12-16T15:52:23Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia",
+    "article_published_at": "2026-12-17T10:27:05Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://quin.fyi/posts/paperback-rust.html",
+    "article_published_at": "2026-12-16T11:11:30Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+    "article_published_at": "2026-12-15T22:50:58Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+    "article_published_at": "2026-12-15T22:58:14Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+    "article_published_at": "2026-12-16T23:54:15Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682",
+    "article_published_at": "2026-12-16T05:00:00Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-467",
+    "article_published_at": "2026-12-13T04:00:00Z",
+    "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://www.namtao.com/it-s-not-wasted-data",
+    "article_published_at": "2026-12-15T22:02:29Z",
+    "digest_date": "2026-12-17"
   }
 ]
