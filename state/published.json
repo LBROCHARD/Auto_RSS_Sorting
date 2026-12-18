@@ -1,57 +1,12 @@
 [
   {
-    "id": "https://gamefromscratch.com/unreal-engine-5-9-released-eula-changes",
-    "article_published_at": "2026-12-10T17:55:20Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "article_published_at": "2026-12-10T15:05:52Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles",
-    "article_published_at": "2026-12-10T11:41:49Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie",
-    "article_published_at": "2026-12-10T14:39:28Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai",
-    "article_published_at": "2026-12-10T17:09:20Z",
-    "digest_date": "2026-12-10"
-  },
-  {
-    "id": "https://next.ink/brief-article/la-commission-europeenne-ne-veut-pas-dune-ia-qui-vire-les-travailleurs",
-    "article_published_at": "2026-12-10T15:48:00Z",
-    "digest_date": "2026-12-10"
-  },
-  {
     "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
     "article_published_at": "2026-12-11T14:59:34Z",
     "digest_date": "2026-12-11"
   },
   {
-    "id": "https://gamefromscratch.com/godot-4-8-released",
-    "article_published_at": "2026-12-10T21:12:34Z",
-    "digest_date": "2026-12-11"
-  },
-  {
     "id": "https://gamefromscratch.com/sbox-goes-free-new-c-renderer",
     "article_published_at": "2026-12-11T15:11:12Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together",
-    "article_published_at": "2026-12-10T16:00:00Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://latent.space/p/lovable",
-    "article_published_at": "2026-12-10T21:51:50Z",
     "digest_date": "2026-12-11"
   },
   {
@@ -105,11 +60,6 @@
     "digest_date": "2026-12-13"
   },
   {
-    "id": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
-    "article_published_at": "2026-12-10T19:08:39Z",
-    "digest_date": "2026-12-13"
-  },
-  {
     "id": "https://servo.org/blog/2026/12/11/servo-0.9.0-release",
     "article_published_at": "2026-12-11T11:58:35Z",
     "digest_date": "2026-12-13"
@@ -128,11 +78,6 @@
     "id": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
     "article_published_at": "2026-12-13T08:37:00Z",
     "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
-    "article_published_at": "2026-12-11T08:00:00Z",
-    "digest_date": "2026-12-14"
   },
   {
     "id": "https://gamefromscratch.com/phaser-4-3-arrakis-released",
@@ -273,5 +218,55 @@
     "id": "https://www.namtao.com/it-s-not-wasted-data",
     "article_published_at": "2026-12-15T22:02:29Z",
     "digest_date": "2026-12-17"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+    "article_published_at": "2026-12-17T23:34:10Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+    "article_published_at": "2026-12-15T08:00:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+    "article_published_at": "2026-12-15T08:00:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://latent.space/p/ainews-claude-conjectures",
+    "article_published_at": "2026-12-18T03:39:31Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://latent.space/p/langchain-agents",
+    "article_published_at": "2026-12-17T14:07:52Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://latent.space/p/top-5-ai-dev-trends-2026",
+    "article_published_at": "2026-12-17T15:00:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses",
+    "article_published_at": "2026-12-17T07:57:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite",
+    "article_published_at": "2026-12-17T12:47:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte",
+    "article_published_at": "2026-12-18T05:53:00Z",
+    "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/18/hang-xu",
+    "article_published_at": "2026-12-18T08:03:51Z",
+    "digest_date": "2026-12-18"
   }
 ]
