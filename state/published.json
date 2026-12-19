@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-    "article_published_at": "2026-12-11T14:59:34Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://gamefromscratch.com/sbox-goes-free-new-c-renderer",
-    "article_published_at": "2026-12-11T15:11:12Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-    "article_published_at": "2026-12-11T12:00:00Z",
-    "digest_date": "2026-12-11"
-  },
-  {
-    "id": "https://arxiv.org/abs/2509.24372",
-    "article_published_at": "2026-12-12T00:40:38Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-    "article_published_at": "2026-12-12T01:57:00Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-    "article_published_at": "2026-12-12T04:30:34Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-    "article_published_at": "2026-12-11T23:52:35Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-    "article_published_at": "2026-12-11T22:30:41Z",
-    "digest_date": "2026-12-12"
-  },
-  {
-    "id": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
-    "article_published_at": "2026-12-11T23:03:38Z",
-    "digest_date": "2026-12-12"
-  },
-  {
     "id": "https://jyn.dev/rust-needs-to-decentralize",
     "article_published_at": "2026-12-13T18:41:15Z",
     "digest_date": "2026-12-13"
@@ -52,16 +7,6 @@
   {
     "id": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
     "article_published_at": "2026-12-12T12:21:28Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire",
-    "article_published_at": "2026-12-11T11:21:00Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://servo.org/blog/2026/12/11/servo-0.9.0-release",
-    "article_published_at": "2026-12-11T11:58:35Z",
     "digest_date": "2026-12-13"
   },
   {
@@ -268,5 +213,55 @@
     "id": "https://simonwillison.net/2026/Dec/18/hang-xu",
     "article_published_at": "2026-12-18T08:03:51Z",
     "digest_date": "2026-12-18"
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4",
+    "article_published_at": "2026-12-17T00:00:00Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://latent.space/p/ainews-gpt-live-1-2",
+    "article_published_at": "2026-12-19T06:17:33Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://latent.space/p/databricks-unity-ontology",
+    "article_published_at": "2026-12-18T17:59:00Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://linuxfr.org/news/fadacore-local-first-software",
+    "article_published_at": "2026-12-19T09:32:46Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
+    "article_published_at": "2026-12-19T07:11:47Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b",
+    "article_published_at": "2026-12-18T16:24:37Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste",
+    "article_published_at": "2026-12-17T12:16:16Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine",
+    "article_published_at": "2026-12-18T16:02:00Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "article_published_at": "2026-12-16T00:00:00Z",
+    "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://openai.com/index/human-oversight-of-ai-research",
+    "article_published_at": "2026-12-18T11:30:00Z",
+    "digest_date": "2026-12-19"
   }
 ]
