@@ -5,23 +5,8 @@
     "digest_date": "2026-12-13"
   },
   {
-    "id": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-    "article_published_at": "2026-12-12T12:21:28Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-    "article_published_at": "2026-12-12T23:54:53Z",
-    "digest_date": "2026-12-13"
-  },
-  {
     "id": "https://www.painterengine.com",
     "article_published_at": "2026-12-13T13:46:15Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-    "article_published_at": "2026-12-13T08:37:00Z",
     "digest_date": "2026-12-13"
   },
   {
@@ -155,11 +140,6 @@
     "digest_date": "2026-12-17"
   },
   {
-    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-467",
-    "article_published_at": "2026-12-13T04:00:00Z",
-    "digest_date": "2026-12-17"
-  },
-  {
     "id": "https://www.namtao.com/it-s-not-wasted-data",
     "article_published_at": "2026-12-15T22:02:29Z",
     "digest_date": "2026-12-17"
@@ -263,5 +243,55 @@
     "id": "https://openai.com/index/human-oversight-of-ai-research",
     "article_published_at": "2026-12-18T11:30:00Z",
     "digest_date": "2026-12-19"
+  },
+  {
+    "id": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
+    "article_published_at": "2026-12-14T18:37:49Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
+    "article_published_at": "2026-12-18T11:08:25Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "article_published_at": "2026-12-19T12:51:30Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages",
+    "article_published_at": "2026-12-18T10:30:17Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-live-1-2",
+    "article_published_at": "2026-12-18T08:00:00Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+    "article_published_at": "2026-12-17T01:02:01Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+    "article_published_at": "2026-12-18T17:30:39Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+    "article_published_at": "2026-12-18T07:10:13Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+    "article_published_at": "2026-12-19T21:53:24Z",
+    "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://www.greenit.fr/2026/12/19/2027-lannee-de-lia-frugale-et-responsable",
+    "article_published_at": "2026-12-19T16:58:53Z",
+    "digest_date": "2026-12-20"
   }
 ]
