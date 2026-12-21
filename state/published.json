@@ -1,15 +1,5 @@
 [
   {
-    "id": "https://jyn.dev/rust-needs-to-decentralize",
-    "article_published_at": "2026-12-13T18:41:15Z",
-    "digest_date": "2026-12-13"
-  },
-  {
-    "id": "https://www.painterengine.com",
-    "article_published_at": "2026-12-13T13:46:15Z",
-    "digest_date": "2026-12-13"
-  },
-  {
     "id": "https://gamefromscratch.com/phaser-4-3-arrakis-released",
     "article_published_at": "2026-12-14T17:01:55Z",
     "digest_date": "2026-12-14"
@@ -25,16 +15,6 @@
     "digest_date": "2026-12-14"
   },
   {
-    "id": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques",
-    "article_published_at": "2026-12-14T08:11:00Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://next.ink/brief-article/discord-phoenix-la-version-native-en-rust-est-en-test-chez-les-abonnes-nitro",
-    "article_published_at": "2026-12-14T11:08:06Z",
-    "digest_date": "2026-12-14"
-  },
-  {
     "id": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware",
     "article_published_at": "2026-12-14T12:37:00Z",
     "digest_date": "2026-12-14"
@@ -42,11 +22,6 @@
   {
     "id": "https://openai.com/index/meet-skydive",
     "article_published_at": "2026-12-14T18:00:00Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-    "article_published_at": "2026-12-13T23:45:15Z",
     "digest_date": "2026-12-14"
   },
   {
@@ -82,16 +57,6 @@
   {
     "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "article_published_at": "2026-12-15T08:00:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "article_published_at": "2026-12-14T00:00:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-    "article_published_at": "2026-12-13T22:16:51Z",
     "digest_date": "2026-12-16"
   },
   {
@@ -293,5 +258,55 @@
     "id": "https://www.greenit.fr/2026/12/19/2027-lannee-de-lia-frugale-et-responsable",
     "article_published_at": "2026-12-19T16:58:53Z",
     "digest_date": "2026-12-20"
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions",
+    "article_published_at": "2026-12-18T00:00:00Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee",
+    "article_published_at": "2026-12-21T08:42:00Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini",
+    "article_published_at": "2026-12-21T07:38:00Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen",
+    "article_published_at": "2026-12-21T06:46:30Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them",
+    "article_published_at": "2026-12-17T23:56:50Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+    "article_published_at": "2026-12-17T00:42:42Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+    "article_published_at": "2026-12-20T22:50:17Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "article_published_at": "2026-12-19T14:24:43Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-468",
+    "article_published_at": "2026-12-20T04:00:00Z",
+    "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+    "article_published_at": "2026-12-20T23:53:22Z",
+    "digest_date": "2026-12-21"
   }
 ]
