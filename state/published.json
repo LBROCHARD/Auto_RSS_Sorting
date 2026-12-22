@@ -1,30 +1,5 @@
 [
   {
-    "id": "https://gamefromscratch.com/phaser-4-3-arrakis-released",
-    "article_published_at": "2026-12-14T17:01:55Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://gamefromscratch.com/unity-7-beta-preview-is-here",
-    "article_published_at": "2026-12-14T19:04:13Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-    "article_published_at": "2026-12-14T21:49:44Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://next.ink/brief-article/la-fondation-wikimedia-explique-avoir-triple-sa-facture-hardware",
-    "article_published_at": "2026-12-14T12:37:00Z",
-    "digest_date": "2026-12-14"
-  },
-  {
-    "id": "https://openai.com/index/meet-skydive",
-    "article_published_at": "2026-12-14T18:00:00Z",
-    "digest_date": "2026-12-14"
-  },
-  {
     "id": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
     "article_published_at": "2026-12-15T16:00:00Z",
     "digest_date": "2026-12-16"
@@ -40,28 +15,8 @@
     "digest_date": "2026-12-16"
   },
   {
-    "id": "https://next.ink/274021/avec-skydive-chatgpt-peut-piloter-un-mac-a-la-voix",
-    "article_published_at": "2026-12-15T07:03:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://next.ink/274057/microsoft-degaine-une-preversion-en-rust-de-son-application-xbox",
-    "article_published_at": "2026-12-15T09:35:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
     "id": "https://next.ink/274077/des-jeux-video-pour-bloquer-des-agents-ia-attaquants",
     "article_published_at": "2026-12-15T14:52:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "article_published_at": "2026-12-15T08:00:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-    "article_published_at": "2026-12-14T23:01:10Z",
     "digest_date": "2026-12-16"
   },
   {
@@ -112,16 +67,6 @@
   {
     "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "article_published_at": "2026-12-17T23:34:10Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-    "article_published_at": "2026-12-15T08:00:00Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-    "article_published_at": "2026-12-15T08:00:00Z",
     "digest_date": "2026-12-18"
   },
   {
@@ -208,11 +153,6 @@
     "id": "https://openai.com/index/human-oversight-of-ai-research",
     "article_published_at": "2026-12-18T11:30:00Z",
     "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
-    "article_published_at": "2026-12-14T18:37:49Z",
-    "digest_date": "2026-12-20"
   },
   {
     "id": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
@@ -308,5 +248,55 @@
     "id": "https://www.youtube.com/watch?v=vgLJN18-FWI",
     "article_published_at": "2026-12-20T23:53:22Z",
     "digest_date": "2026-12-21"
+  },
+  {
+    "id": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+    "article_published_at": "2026-12-22T03:18:21Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://linuxfr.org/news/la-genese-du-64-bits-et-de-la-chaine-de-compilation-moderne-au-sein-de-slitaz",
+    "article_published_at": "2026-12-22T11:20:17Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://metalbear.com/blog/rammux",
+    "article_published_at": "2026-12-22T04:54:52Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia",
+    "article_published_at": "2026-12-21T13:14:28Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite",
+    "article_published_at": "2026-12-22T07:06:00Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents",
+    "article_published_at": "2026-12-22T10:06:29Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia",
+    "article_published_at": "2026-12-22T11:13:49Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+    "article_published_at": "2026-12-21T23:59:32Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+    "article_published_at": "2026-12-21T23:47:39Z",
+    "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+    "article_published_at": "2026-12-22T10:13:44Z",
+    "digest_date": "2026-12-22"
   }
 ]
