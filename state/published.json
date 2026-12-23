@@ -1,25 +1,5 @@
 [
   {
-    "id": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-    "article_published_at": "2026-12-15T16:00:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "article_published_at": "2026-12-15T18:00:53Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://latent.space/p/harbor",
-    "article_published_at": "2026-12-15T21:51:03Z",
-    "digest_date": "2026-12-16"
-  },
-  {
-    "id": "https://next.ink/274077/des-jeux-video-pour-bloquer-des-agents-ia-attaquants",
-    "article_published_at": "2026-12-15T14:52:00Z",
-    "digest_date": "2026-12-16"
-  },
-  {
     "id": "https://latent.space/p/dyno",
     "article_published_at": "2026-12-17T02:22:56Z",
     "digest_date": "2026-12-17"
@@ -35,33 +15,8 @@
     "digest_date": "2026-12-17"
   },
   {
-    "id": "https://quin.fyi/posts/paperback-rust.html",
-    "article_published_at": "2026-12-16T11:11:30Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-    "article_published_at": "2026-12-15T22:50:58Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-    "article_published_at": "2026-12-15T22:58:14Z",
-    "digest_date": "2026-12-17"
-  },
-  {
     "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
     "article_published_at": "2026-12-16T23:54:15Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://this-week-in-rust.org/blog/2026/12/16/this-week-in-rust-682",
-    "article_published_at": "2026-12-16T05:00:00Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://www.namtao.com/it-s-not-wasted-data",
-    "article_published_at": "2026-12-15T22:02:29Z",
     "digest_date": "2026-12-17"
   },
   {
@@ -142,11 +97,6 @@
   {
     "id": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine",
     "article_published_at": "2026-12-18T16:02:00Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "article_published_at": "2026-12-16T00:00:00Z",
     "digest_date": "2026-12-19"
   },
   {
@@ -298,5 +248,55 @@
     "id": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
     "article_published_at": "2026-12-22T10:13:44Z",
     "digest_date": "2026-12-22"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+    "article_published_at": "2026-12-22T16:00:00Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "article_published_at": "2026-12-22T14:02:46Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://gamefromscratch.com/jasperengine-hands-on",
+    "article_published_at": "2026-12-22T16:05:50Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent",
+    "article_published_at": "2026-12-23T06:42:00Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher",
+    "article_published_at": "2026-12-22T15:16:30Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+    "article_published_at": "2026-12-22T23:53:09Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+    "article_published_at": "2026-12-23T10:29:47Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026",
+    "article_published_at": "2026-12-22T14:51:38Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://tufalabs.ai/research/tufazip",
+    "article_published_at": "2026-12-22T22:25:31Z",
+    "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+    "article_published_at": "2026-12-22T10:59:44Z",
+    "digest_date": "2026-12-23"
   }
 ]
