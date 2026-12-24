@@ -1,25 +1,5 @@
 [
   {
-    "id": "https://latent.space/p/dyno",
-    "article_published_at": "2026-12-17T02:22:56Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://linuxfr.org/news/plustek-opticbook-4800-un-pilote-libre-pour-linux-et-une-application-de-numerisation-de-livres",
-    "article_published_at": "2026-12-16T15:52:23Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia",
-    "article_published_at": "2026-12-17T10:27:05Z",
-    "digest_date": "2026-12-17"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-    "article_published_at": "2026-12-16T23:54:15Z",
-    "digest_date": "2026-12-17"
-  },
-  {
     "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "article_published_at": "2026-12-17T23:34:10Z",
     "digest_date": "2026-12-18"
@@ -40,11 +20,6 @@
     "digest_date": "2026-12-18"
   },
   {
-    "id": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses",
-    "article_published_at": "2026-12-17T07:57:00Z",
-    "digest_date": "2026-12-18"
-  },
-  {
     "id": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite",
     "article_published_at": "2026-12-17T12:47:00Z",
     "digest_date": "2026-12-18"
@@ -58,11 +33,6 @@
     "id": "https://simonwillison.net/2026/Dec/18/hang-xu",
     "article_published_at": "2026-12-18T08:03:51Z",
     "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4",
-    "article_published_at": "2026-12-17T00:00:00Z",
-    "digest_date": "2026-12-19"
   },
   {
     "id": "https://latent.space/p/ainews-gpt-live-1-2",
@@ -125,11 +95,6 @@
     "digest_date": "2026-12-20"
   },
   {
-    "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
-    "article_published_at": "2026-12-17T01:02:01Z",
-    "digest_date": "2026-12-20"
-  },
-  {
     "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
     "article_published_at": "2026-12-18T17:30:39Z",
     "digest_date": "2026-12-20"
@@ -172,11 +137,6 @@
   {
     "id": "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them",
     "article_published_at": "2026-12-17T23:56:50Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
-    "article_published_at": "2026-12-17T00:42:42Z",
     "digest_date": "2026-12-21"
   },
   {
@@ -298,5 +258,55 @@
     "id": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
     "article_published_at": "2026-12-22T10:59:44Z",
     "digest_date": "2026-12-23"
+  },
+  {
+    "id": "https://gamefromscratch.com/create-shaders-using-c-with-yotsuba-shader",
+    "article_published_at": "2026-12-23T16:15:56Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1",
+    "article_published_at": "2026-12-23T12:00:00Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://latent.space/p/ainews-agent-oversight",
+    "article_published_at": "2026-12-24T08:09:05Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://latent.space/p/openai-agentic-modes",
+    "article_published_at": "2026-12-23T15:00:00Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo",
+    "article_published_at": "2026-12-23T19:20:05Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+    "article_published_at": "2026-12-23T12:54:55Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs",
+    "article_published_at": "2026-12-24T11:26:10Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+    "article_published_at": "2026-12-23T23:55:15Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://this-week-in-rust.org/blog/2026/12/23/this-week-in-rust-683",
+    "article_published_at": "2026-12-23T05:00:00Z",
+    "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+    "article_published_at": "2026-12-23T20:32:26Z",
+    "digest_date": "2026-12-24"
   }
 ]
