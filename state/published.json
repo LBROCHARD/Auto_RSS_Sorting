@@ -1,40 +1,5 @@
 [
   {
-    "id": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-    "article_published_at": "2026-12-17T23:34:10Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://latent.space/p/ainews-claude-conjectures",
-    "article_published_at": "2026-12-18T03:39:31Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://latent.space/p/langchain-agents",
-    "article_published_at": "2026-12-17T14:07:52Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://latent.space/p/top-5-ai-dev-trends-2026",
-    "article_published_at": "2026-12-17T15:00:00Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite",
-    "article_published_at": "2026-12-17T12:47:00Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte",
-    "article_published_at": "2026-12-18T05:53:00Z",
-    "digest_date": "2026-12-18"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/18/hang-xu",
-    "article_published_at": "2026-12-18T08:03:51Z",
-    "digest_date": "2026-12-18"
-  },
-  {
     "id": "https://latent.space/p/ainews-gpt-live-1-2",
     "article_published_at": "2026-12-19T06:17:33Z",
     "digest_date": "2026-12-19"
@@ -60,24 +25,9 @@
     "digest_date": "2026-12-19"
   },
   {
-    "id": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste",
-    "article_published_at": "2026-12-17T12:16:16Z",
-    "digest_date": "2026-12-19"
-  },
-  {
     "id": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine",
     "article_published_at": "2026-12-18T16:02:00Z",
     "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://openai.com/index/human-oversight-of-ai-research",
-    "article_published_at": "2026-12-18T11:30:00Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
-    "article_published_at": "2026-12-18T11:08:25Z",
-    "digest_date": "2026-12-20"
   },
   {
     "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
@@ -85,23 +35,8 @@
     "digest_date": "2026-12-20"
   },
   {
-    "id": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages",
-    "article_published_at": "2026-12-18T10:30:17Z",
-    "digest_date": "2026-12-20"
-  },
-  {
-    "id": "https://openai.com/index/introducing-gpt-live-1-2",
-    "article_published_at": "2026-12-18T08:00:00Z",
-    "digest_date": "2026-12-20"
-  },
-  {
     "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
     "article_published_at": "2026-12-18T17:30:39Z",
-    "digest_date": "2026-12-20"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-    "article_published_at": "2026-12-18T07:10:13Z",
     "digest_date": "2026-12-20"
   },
   {
@@ -113,11 +48,6 @@
     "id": "https://www.greenit.fr/2026/12/19/2027-lannee-de-lia-frugale-et-responsable",
     "article_published_at": "2026-12-19T16:58:53Z",
     "digest_date": "2026-12-20"
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions",
-    "article_published_at": "2026-12-18T00:00:00Z",
-    "digest_date": "2026-12-21"
   },
   {
     "id": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee",
@@ -132,11 +62,6 @@
   {
     "id": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen",
     "article_published_at": "2026-12-21T06:46:30Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them",
-    "article_published_at": "2026-12-17T23:56:50Z",
     "digest_date": "2026-12-21"
   },
   {
@@ -308,5 +233,55 @@
     "id": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
     "article_published_at": "2026-12-23T20:32:26Z",
     "digest_date": "2026-12-24"
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+    "article_published_at": "2026-12-24T00:00:00Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://latent.space/p/greptile",
+    "article_published_at": "2026-12-24T19:22:22Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
+    "article_published_at": "2026-12-24T12:13:48Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia",
+    "article_published_at": "2026-12-23T16:34:09Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1",
+    "article_published_at": "2026-12-24T14:15:16Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees",
+    "article_published_at": "2026-12-24T14:03:27Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia",
+    "article_published_at": "2026-12-23T14:20:11Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "article_published_at": "2026-12-23T00:00:00Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+    "article_published_at": "2026-12-24T22:58:15Z",
+    "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+    "article_published_at": "2026-12-25T11:31:54Z",
+    "digest_date": "2026-12-25"
   }
 ]
