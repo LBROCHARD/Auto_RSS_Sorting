@@ -1,42 +1,7 @@
 [
   {
-    "id": "https://latent.space/p/ainews-gpt-live-1-2",
-    "article_published_at": "2026-12-19T06:17:33Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://latent.space/p/databricks-unity-ontology",
-    "article_published_at": "2026-12-18T17:59:00Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://linuxfr.org/news/fadacore-local-first-software",
-    "article_published_at": "2026-12-19T09:32:46Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
-    "article_published_at": "2026-12-19T07:11:47Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b",
-    "article_published_at": "2026-12-18T16:24:37Z",
-    "digest_date": "2026-12-19"
-  },
-  {
-    "id": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine",
-    "article_published_at": "2026-12-18T16:02:00Z",
-    "digest_date": "2026-12-19"
-  },
-  {
     "id": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
     "article_published_at": "2026-12-19T12:51:30Z",
-    "digest_date": "2026-12-20"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-    "article_published_at": "2026-12-18T17:30:39Z",
     "digest_date": "2026-12-20"
   },
   {
@@ -283,5 +248,55 @@
     "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
     "article_published_at": "2026-12-25T11:31:54Z",
     "digest_date": "2026-12-25"
+  },
+  {
+    "id": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "article_published_at": "2026-12-25T15:10:08Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://linuxfr.org/news/mitoyen-un-logiciel-libre-pour-les-syndics-benevoles-de-petites-coproprietes",
+    "article_published_at": "2026-12-24T13:43:40Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://next.ink/275123/epic-games-sexplique-sur-linterdiction-dentrainer-des-ia-sur-fortnite",
+    "article_published_at": "2026-12-22T12:37:00Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux",
+    "article_published_at": "2026-12-22T14:19:56Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+    "article_published_at": "2026-12-22T23:49:26Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+    "article_published_at": "2026-12-22T23:57:20Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+    "article_published_at": "2026-12-22T23:58:27Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+    "article_published_at": "2026-12-26T05:10:47Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+    "article_published_at": "2026-12-23T12:49:15Z",
+    "digest_date": "2026-12-26"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=GLnhonvVacE",
+    "article_published_at": "2026-12-25T18:02:55Z",
+    "digest_date": "2026-12-26"
   }
 ]
