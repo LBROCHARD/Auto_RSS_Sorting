@@ -1,30 +1,5 @@
 [
   {
-    "id": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee",
-    "article_published_at": "2026-12-21T08:42:00Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini",
-    "article_published_at": "2026-12-21T07:38:00Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen",
-    "article_published_at": "2026-12-21T06:46:30Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
-    "article_published_at": "2026-12-20T22:50:17Z",
-    "digest_date": "2026-12-21"
-  },
-  {
-    "id": "https://www.youtube.com/watch?v=vgLJN18-FWI",
-    "article_published_at": "2026-12-20T23:53:22Z",
-    "digest_date": "2026-12-21"
-  },
-  {
     "id": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
     "article_published_at": "2026-12-22T03:18:21Z",
     "digest_date": "2026-12-22"
@@ -37,11 +12,6 @@
   {
     "id": "https://metalbear.com/blog/rammux",
     "article_published_at": "2026-12-22T04:54:52Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia",
-    "article_published_at": "2026-12-21T13:14:28Z",
     "digest_date": "2026-12-22"
   },
   {
@@ -310,11 +280,6 @@
     "digest_date": "2026-12-27"
   },
   {
-    "id": "https://next.ink/274959/comment-un-faux-entretien-dembauche-a-permis-de-pirater-1password",
-    "article_published_at": "2026-12-21T13:47:00Z",
-    "digest_date": "2026-12-27"
-  },
-  {
     "id": "https://openai.com/index/openai-safety-cases-update",
     "article_published_at": "2026-12-22T12:00:00Z",
     "digest_date": "2026-12-27"
@@ -323,5 +288,55 @@
     "id": "https://simonwillison.net/2026/Dec/21/datasette-files",
     "article_published_at": "2026-12-21T20:27:51Z",
     "digest_date": "2026-12-27"
+  },
+  {
+    "id": "https://cargo-portable.netlify.app",
+    "article_published_at": "2026-12-28T03:42:03Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://chunkofcoal.com/posts/gpu-json",
+    "article_published_at": "2026-12-27T16:49:14Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt",
+    "article_published_at": "2026-12-23T15:04:12Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer",
+    "article_published_at": "2026-12-28T06:53:27Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees",
+    "article_published_at": "2026-12-28T08:48:59Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+    "article_published_at": "2026-12-27T11:54:04Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+    "article_published_at": "2026-12-27T12:25:25Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+    "article_published_at": "2026-12-27T10:05:56Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
+    "article_published_at": "2026-12-27T14:37:41Z",
+    "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+    "article_published_at": "2026-12-27T08:19:01Z",
+    "digest_date": "2026-12-28"
   }
 ]
