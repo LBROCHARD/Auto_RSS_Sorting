@@ -1,50 +1,5 @@
 [
   {
-    "id": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
-    "article_published_at": "2026-12-22T03:18:21Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://linuxfr.org/news/la-genese-du-64-bits-et-de-la-chaine-de-compilation-moderne-au-sein-de-slitaz",
-    "article_published_at": "2026-12-22T11:20:17Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://metalbear.com/blog/rammux",
-    "article_published_at": "2026-12-22T04:54:52Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite",
-    "article_published_at": "2026-12-22T07:06:00Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents",
-    "article_published_at": "2026-12-22T10:06:29Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia",
-    "article_published_at": "2026-12-22T11:13:49Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-    "article_published_at": "2026-12-21T23:59:32Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-    "article_published_at": "2026-12-21T23:47:39Z",
-    "digest_date": "2026-12-22"
-  },
-  {
-    "id": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
-    "article_published_at": "2026-12-22T10:13:44Z",
-    "digest_date": "2026-12-22"
-  },
-  {
     "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "article_published_at": "2026-12-22T16:00:00Z",
     "digest_date": "2026-12-23"
@@ -87,11 +42,6 @@
   {
     "id": "https://tufalabs.ai/research/tufazip",
     "article_published_at": "2026-12-22T22:25:31Z",
-    "digest_date": "2026-12-23"
-  },
-  {
-    "id": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-    "article_published_at": "2026-12-22T10:59:44Z",
     "digest_date": "2026-12-23"
   },
   {
@@ -205,11 +155,6 @@
     "digest_date": "2026-12-26"
   },
   {
-    "id": "https://next.ink/275123/epic-games-sexplique-sur-linterdiction-dentrainer-des-ia-sur-fortnite",
-    "article_published_at": "2026-12-22T12:37:00Z",
-    "digest_date": "2026-12-26"
-  },
-  {
     "id": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux",
     "article_published_at": "2026-12-22T14:19:56Z",
     "digest_date": "2026-12-26"
@@ -245,16 +190,6 @@
     "digest_date": "2026-12-26"
   },
   {
-    "id": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-    "article_published_at": "2026-12-21T17:30:16Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "article_published_at": "2026-12-21T18:12:39Z",
-    "digest_date": "2026-12-27"
-  },
-  {
     "id": "https://latent.space/p/ainews-openhands-micro1",
     "article_published_at": "2026-12-23T07:44:11Z",
     "digest_date": "2026-12-27"
@@ -262,31 +197,6 @@
   {
     "id": "https://latent.space/p/goodfire-2",
     "article_published_at": "2026-12-26T23:44:20Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
-    "article_published_at": "2026-12-21T19:58:55Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://latent.space/p/yc-ai",
-    "article_published_at": "2026-12-21T16:00:00Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
-    "article_published_at": "2026-12-21T22:53:28Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://openai.com/index/openai-safety-cases-update",
-    "article_published_at": "2026-12-22T12:00:00Z",
-    "digest_date": "2026-12-27"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/21/datasette-files",
-    "article_published_at": "2026-12-21T20:27:51Z",
     "digest_date": "2026-12-27"
   },
   {
@@ -338,5 +248,55 @@
     "id": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
     "article_published_at": "2026-12-27T08:19:01Z",
     "digest_date": "2026-12-28"
+  },
+  {
+    "id": "https://arxiv.org/abs/2612.17672",
+    "article_published_at": "2026-12-29T00:19:08Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+    "article_published_at": "2026-12-28T16:00:00Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://latent.space/p/ai-media-2026",
+    "article_published_at": "2026-12-28T15:00:00Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://latent.space/p/ainews-declaude",
+    "article_published_at": "2026-12-29T06:27:20Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://linuxfr.org/news/pyinfra-votre-infrastructure-merite-du-vrai-code-python-pas-de-la-soupe-yaml",
+    "article_published_at": "2026-12-29T08:48:55Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude",
+    "article_published_at": "2026-12-29T07:57:01Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens",
+    "article_published_at": "2026-12-28T14:23:39Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode",
+    "article_published_at": "2026-12-29T09:13:56Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+    "article_published_at": "2026-12-25T08:57:27Z",
+    "digest_date": "2026-12-29"
+  },
+  {
+    "id": "https://yazlabs.com/case-studies/drawerllm",
+    "article_published_at": "2026-12-29T10:56:55Z",
+    "digest_date": "2026-12-29"
   }
 ]
