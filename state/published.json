@@ -1,62 +1,7 @@
 [
   {
-    "id": "https://gamefromscratch.com/create-shaders-using-c-with-yotsuba-shader",
-    "article_published_at": "2026-12-23T16:15:56Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://latent.space/p/ainews-agent-oversight",
-    "article_published_at": "2026-12-24T08:09:05Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://latent.space/p/openai-agentic-modes",
-    "article_published_at": "2026-12-23T15:00:00Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo",
-    "article_published_at": "2026-12-23T19:20:05Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
-    "article_published_at": "2026-12-23T12:54:55Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs",
-    "article_published_at": "2026-12-24T11:26:10Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/23/datasette-edit",
-    "article_published_at": "2026-12-23T23:55:15Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
-    "article_published_at": "2026-12-23T20:32:26Z",
-    "digest_date": "2026-12-24"
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-    "article_published_at": "2026-12-24T00:00:00Z",
-    "digest_date": "2026-12-25"
-  },
-  {
     "id": "https://latent.space/p/greptile",
     "article_published_at": "2026-12-24T19:22:22Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
-    "article_published_at": "2026-12-24T12:13:48Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia",
-    "article_published_at": "2026-12-23T16:34:09Z",
     "digest_date": "2026-12-25"
   },
   {
@@ -67,11 +12,6 @@
   {
     "id": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees",
     "article_published_at": "2026-12-24T14:03:27Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia",
-    "article_published_at": "2026-12-23T14:20:11Z",
     "digest_date": "2026-12-25"
   },
   {
@@ -100,11 +40,6 @@
     "digest_date": "2026-12-26"
   },
   {
-    "id": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
-    "article_published_at": "2026-12-23T12:49:15Z",
-    "digest_date": "2026-12-26"
-  },
-  {
     "id": "https://www.youtube.com/watch?v=GLnhonvVacE",
     "article_published_at": "2026-12-25T18:02:55Z",
     "digest_date": "2026-12-26"
@@ -122,11 +57,6 @@
   {
     "id": "https://chunkofcoal.com/posts/gpu-json",
     "article_published_at": "2026-12-27T16:49:14Z",
-    "digest_date": "2026-12-28"
-  },
-  {
-    "id": "https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt",
-    "article_published_at": "2026-12-23T15:04:12Z",
     "digest_date": "2026-12-28"
   },
   {
@@ -225,11 +155,6 @@
     "digest_date": "2026-12-30"
   },
   {
-    "id": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b",
-    "article_published_at": "2026-12-24T09:26:05Z",
-    "digest_date": "2026-12-30"
-  },
-  {
     "id": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos",
     "article_published_at": "2026-12-30T07:01:54Z",
     "digest_date": "2026-12-30"
@@ -263,5 +188,55 @@
     "id": "https://suddle.dev/posts/proc-macros",
     "article_published_at": "2026-12-29T22:33:57Z",
     "digest_date": "2026-12-30"
+  },
+  {
+    "id": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "article_published_at": "2026-12-30T16:00:00Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes",
+    "article_published_at": "2026-12-30T22:52:05Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+    "article_published_at": "2026-12-31T06:33:49Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://linuxfr.org/news/aux-origines-du-second-gpu-une-bande-de-fideles-collegues-de-la-silicon-valley",
+    "article_published_at": "2026-12-31T08:35:47Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://linuxfr.org/news/mooc-pour-se-former-a-l-ecoconception-logicielle",
+    "article_published_at": "2026-12-30T13:01:30Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+    "article_published_at": "2026-12-31T12:06:14Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic",
+    "article_published_at": "2026-12-31T07:49:00Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://this-week-in-rust.org/blog/2026/12/30/this-week-in-rust-684",
+    "article_published_at": "2026-12-30T05:00:00Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-469",
+    "article_published_at": "2026-12-27T04:00:00Z",
+    "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://youtu.be/LC6nVpZs28U",
+    "article_published_at": "2026-12-30T23:41:45Z",
+    "digest_date": "2026-12-31"
   }
 ]
