@@ -1,37 +1,7 @@
 [
   {
-    "id": "https://latent.space/p/greptile",
-    "article_published_at": "2026-12-24T19:22:22Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1",
-    "article_published_at": "2026-12-24T14:15:16Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees",
-    "article_published_at": "2026-12-24T14:03:27Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/24/dbshare-town",
-    "article_published_at": "2026-12-24T22:58:15Z",
-    "digest_date": "2026-12-25"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
-    "article_published_at": "2026-12-25T11:31:54Z",
-    "digest_date": "2026-12-25"
-  },
-  {
     "id": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
     "article_published_at": "2026-12-25T15:10:08Z",
-    "digest_date": "2026-12-26"
-  },
-  {
-    "id": "https://linuxfr.org/news/mitoyen-un-logiciel-libre-pour-les-syndics-benevoles-de-petites-coproprietes",
-    "article_published_at": "2026-12-24T13:43:40Z",
     "digest_date": "2026-12-26"
   },
   {
@@ -135,11 +105,6 @@
     "digest_date": "2026-12-29"
   },
   {
-    "id": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
-    "article_published_at": "2026-12-25T08:57:27Z",
-    "digest_date": "2026-12-29"
-  },
-  {
     "id": "https://yazlabs.com/case-studies/drawerllm",
     "article_published_at": "2026-12-29T10:56:55Z",
     "digest_date": "2026-12-29"
@@ -238,5 +203,55 @@
     "id": "https://youtu.be/LC6nVpZs28U",
     "article_published_at": "2026-12-30T23:41:45Z",
     "digest_date": "2026-12-31"
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "article_published_at": "2026-12-30T00:00:00Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://latent.space/p/ainews-grok-5",
+    "article_published_at": "2027-01-01T02:03:22Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://latent.space/p/dailygram",
+    "article_published_at": "2026-12-29T21:57:06Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://mstdn.ca/@jmcneill/117878391142282560",
+    "article_published_at": "2026-12-31T16:48:41Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia",
+    "article_published_at": "2026-12-31T13:07:10Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates",
+    "article_published_at": "2026-12-31T07:10:04Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/30/helen-toner",
+    "article_published_at": "2026-12-30T12:44:22Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+    "article_published_at": "2026-12-31T23:33:36Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/31/unkernel",
+    "article_published_at": "2026-12-31T23:47:39Z",
+    "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+    "article_published_at": "2026-12-31T16:59:06Z",
+    "digest_date": "2027-01-01"
   }
 ]
