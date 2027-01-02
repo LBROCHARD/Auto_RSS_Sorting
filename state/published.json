@@ -1,20 +1,5 @@
 [
   {
-    "id": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-    "article_published_at": "2026-12-25T15:10:08Z",
-    "digest_date": "2026-12-26"
-  },
-  {
-    "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-    "article_published_at": "2026-12-26T05:10:47Z",
-    "digest_date": "2026-12-26"
-  },
-  {
-    "id": "https://www.youtube.com/watch?v=GLnhonvVacE",
-    "article_published_at": "2026-12-25T18:02:55Z",
-    "digest_date": "2026-12-26"
-  },
-  {
     "id": "https://latent.space/p/goodfire-2",
     "article_published_at": "2026-12-26T23:44:20Z",
     "digest_date": "2026-12-27"
@@ -253,5 +238,55 @@
     "id": "https://www.youtube.com/watch?v=ec9bL6xDotI",
     "article_published_at": "2026-12-31T16:59:06Z",
     "digest_date": "2027-01-01"
+  },
+  {
+    "id": "https://latent.space/p/2026-recap",
+    "article_published_at": "2026-12-31T21:37:40Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres",
+    "article_published_at": "2026-12-29T22:57:44Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-52-de-l-annee-2026",
+    "article_published_at": "2026-12-29T08:54:09Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+    "article_published_at": "2027-01-01T15:22:21Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis",
+    "article_published_at": "2026-12-29T16:11:31Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma",
+    "article_published_at": "2026-12-30T14:56:45Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+    "article_published_at": "2026-12-29T20:24:35Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+    "article_published_at": "2027-01-01T23:58:18Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://simonwillison.net/2027/Jan/2/trivial",
+    "article_published_at": "2027-01-02T09:01:52Z",
+    "digest_date": "2027-01-02"
+  },
+  {
+    "id": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+    "article_published_at": "2027-01-01T18:20:05Z",
+    "digest_date": "2027-01-02"
   }
 ]
